@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>অগ্রজ | Agraj</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#1d1b3a;--soft:#4a4868;--card:#f4f2ff;--sun:#ffb703;--coral:#f4503c;--teal:#0b8a7a;--indigo:#3a2fa0;--on-color:#1d1b3a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14122b;--ink:#f5f3ff;--soft:#c3bfe6;--card:#221f45;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14122b;--ink:#f5f3ff;--soft:#c3bfe6;--card:#221f45;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;font-size:1.05rem;line-height:1.7}
+h1,h2,h3,.brand{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.2;margin:0}
+body.l-bn .en{display:none}body:not(.l-bn) .bn{display:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+nav{display:flex;flex-wrap:wrap;gap:6px;order:3;width:100%;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:6px 14px;border-radius:99px}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a.don{background:var(--coral);font-weight:800;padding:8px 20px;box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+nav a.don:hover{background:#ff6a55}
+@media(min-width:820px){nav{order:2;width:auto}}
+.don-box{background:var(--coral);color:#fff}.don-box p{color:#fff}.don-box .btn{background:var(--sun);color:var(--on-color)}
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:#fff;font-weight:600;padding:6px 14px;border-radius:99px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:" \25BE"}
+.dd summary:hover,.dd[open] summary{background:rgba(255,255,255,.18)}
+.menu{position:absolute;left:0;top:100%;min-width:230px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:5}
+nav .menu a{display:block;color:#1d1b3a;padding:10px 14px;border-radius:10px}
+nav .menu a:hover{background:#ece9ff}
+.tile .btn{background:var(--ink);color:var(--bg);margin:14px 0 0}
+[hidden]{display:none!important}
+body.formpage .hero{padding-bottom:28px}body.formpage .hero h1,body.formpage .hero p,body.formpage .hero .btn{display:none}
+.fv{max-width:680px;margin:0 auto;padding:40px 20px 56px}
+.fv form{display:grid;gap:16px}
+.fv label{display:block;font-weight:600;margin-bottom:4px}
+.fv input,.fv select{width:100%;font:inherit;padding:10px 12px;border:2px solid var(--soft);border-radius:12px;background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.fv .btn{border:0;cursor:pointer;font:inherit;font-weight:600;background:var(--coral);color:#fff}
+#prev{width:110px;height:130px;object-fit:cover;border-radius:12px;margin-top:8px;display:none}
+.msg{background:var(--card);border-radius:16px;padding:14px 18px}
+.hint{font-size:.9rem;color:var(--soft);font-weight:400}
+.fv label.chk{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:16px;padding:14px 16px}
+.fv .chk input{width:auto;margin-top:7px;transform:scale(1.4)}
+.fv textarea{width:100%;min-height:130px;resize:vertical;font:inherit;padding:10px 12px;border:2px solid var(--soft);border-radius:12px;background:var(--bg);color:var(--ink)}
+.mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.mc{display:flex;gap:14px;align-items:flex-start;background:var(--card);border-radius:20px;padding:14px}
+.mc .av{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;background:var(--indigo);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.3rem}
+.mc b{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:1.15rem;display:block;line-height:1.3}
+.mc .uid{font-weight:600;color:var(--coral)}
+.mc small{display:block;color:var(--soft);line-height:1.5;font-size:.9rem}
+.note{display:inline-block;border:2px dashed #fff;border-radius:16px;padding:10px 18px;margin:0 auto 22px}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.6rem;font-weight:800;text-decoration:none}
+.tog{display:flex;border:2px solid #fff;border-radius:99px;overflow:hidden}
+.tog button{font:inherit;font-size:.95rem;border:0;background:none;color:#fff;padding:4px 14px;cursor:pointer}
+.tog button[aria-pressed=true]{background:#fff;color:var(--indigo)}
+.hero{background:var(--indigo);color:#fff;border-radius:0 0 40px 40px;padding:56px 0 72px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.4rem,8vw,4.6rem);font-weight:800;max-width:14ch}
+.hero p{max-width:34ch;font-size:1.2rem;color:#e6e3ff;margin:18px 0 28px}
+.btn{display:inline-block;background:var(--sun);color:var(--on-color);font-weight:600;padding:12px 26px;border-radius:99px;text-decoration:none;margin-right:10px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff;padding:10px 24px}
+.dots{position:absolute;right:-70px;bottom:-70px;width:240px;height:240px;opacity:.6;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+section{padding:64px 0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:10px}
+.lead{color:var(--soft);max-width:52ch;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.tile{border-radius:24px 24px 24px 6px;padding:24px;color:var(--on-color)}
+.tile h3{font-size:1.4rem;margin-bottom:6px}
+.tile p{margin:0}
+.t1{background:var(--sun)}.t2{background:#ff8a7a}.t3{background:#5fd3b8}.t4{background:#b9b2ff}
+.join{background:var(--card);border-radius:32px;padding:40px 28px;text-align:center}
+.join p{margin:8px auto 22px;max-width:44ch;color:var(--soft)}
+.join .btn{background:var(--coral);color:#fff}
+footer{padding:28px 0 36px;color:var(--soft);text-align:center;font-size:.95rem}
+@media (prefers-reduced-motion:no-preference){.dots circle{animation:pop .9s ease both}@keyframes pop{from{transform:scale(0);opacity:0}}.dots circle{transform-box:fill-box;transform-origin:center}}
+</style>
+</head>
+<body>
+<noscript><div style="background:#b00;color:#fff;padding:8px;font:14px sans-serif">JavaScript is blocked here. জাভাস্ক্রিপ্ট বন্ধ আছে।</div></noscript>
+<div class="hero">
+<svg class="dots" viewBox="0 0 280 280" aria-hidden="true"><circle cx="140" cy="140" r="120" fill="#ffb703"/><circle cx="90" cy="190" r="70" fill="#f4503c"/><circle cx="200" cy="90" r="46" fill="#0b8a7a"/></svg>
+<div class="wrap">
+<header>
+<a class="brand" href="#top" id="top" style="color:#fff"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#ffb703"/><path d="M8 24l9-14 9 14M12 24l5-8 5 8" fill="none" stroke="#1d1b3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="bn">অগ্রজ</span><span class="en">Agraj</span></a>
+<nav aria-label="Main">
+<a href="#top"><span class="bn">হোম</span><span class="en">Home</span></a>
+<a href="#upcoming"><span class="bn">আসন্ন প্রকল্প</span><span class="en">Upcoming Project</span></a>
+<a href="#members"><span class="bn">সদস্য</span><span class="en">Members</span></a>
+<details class="dd"><summary><span class="bn">আবেদন</span><span class="en">Apply</span></summary>
+<div class="menu">
+<a href="#form-work" onclick="this.closest('details').open=false"><span class="bn">কাজের জন্য আবেদন</span><span class="en">Apply for Work</span></a>
+<a href="#form-member" onclick="this.closest('details').open=false"><span class="bn">সদস্য হোন</span><span class="en">Become a Member</span></a>
+<a href="#form-zone" onclick="this.closest('details').open=false"><span class="bn">নতুন জোনের জন্য আবেদন</span><span class="en">Apply for a new zone</span></a>
+</div></details>
+<a href="#ourwork"><span class="bn">আমাদের কাজ</span><span class="en">Our Work</span></a>
+<a href="#about"><span class="bn">আমাদের কথা</span><span class="en">About</span></a>
+<a href="#contact"><span class="bn">যোগাযোগ</span><span class="en">Contact Us</span></a>
+<a class="don" href="#donate">♥ <span class="bn">অনুদান</span><span class="en">Donation</span></a>
+</nav>
+<div class="tog" role="group" aria-label="Language">
+<button type="button" data-l="bn" aria-pressed="false" onclick="setLang('bn')">বাংলা</button><button type="button" data-l="en" aria-pressed="true" onclick="setLang('en')">English</button>
+</div>
+</header>
+<h1><span class="bn">ছোট সমস্যা, বড় পরিবর্তনের শুরু</span><span class="en">Small problems solved. Big change begun.</span></h1>
+<p><span class="bn">অগ্রজ একটি সমাজ-উন্নয়ন সংগঠন। আমরা এলাকার ছোট ছোট সমস্যা সমাধানে একসাথে কাজ করি।</span><span class="en">Agraj is a social-development organization. We work together to fix the small problems in our communities.</span></p>
+<a class="btn" href="#join"><span class="bn">আমাদের সাথে যুক্ত হোন</span><span class="en">Join us</span></a>
+<a class="btn alt" href="#work"><span class="bn">আমরা কী করি</span><span class="en">What we do</span></a>
+</div>
+</div>
+
+<main class="wrap">
+<section id="work">
+<h2><span class="bn">আমরা কী করি</span><span class="en">What we do</span></h2>
+<p class="lead"><span class="bn">সমাজ বদলায় প্রতিবেশীর হাত ধরে। আমরা চারটি ক্ষেত্রে মনোযোগ দিই।</span><span class="en">Society changes when neighbors act together. We focus on four areas.</span></p>
+<div class="grid">
+<div class="tile t1"><h3><span class="bn">শিক্ষা</span><span class="en">Education</span></h3><p><span class="bn">শিশুদের পড়াশোনায় পাশে থাকা।</span><span class="en">Supporting children’s learning.</span></p></div>
+<div class="tile t2"><h3><span class="bn">স্বাস্থ্য</span><span class="en">Health</span></h3><p><span class="bn">স্বাস্থ্য-সচেতনতা ও সহায়তা।</span><span class="en">Awareness and everyday support.</span></p></div>
+<div class="tile t3"><h3><span class="bn">পরিবেশ</span><span class="en">Environment</span></h3><p><span class="bn">পরিচ্ছন্ন ও সবুজ এলাকা গড়া।</span><span class="en">Keeping our areas clean and green.</span></p></div>
+<div class="tile t4"><h3><span class="bn">সমাজসেবা</span><span class="en">Community care</span></h3><p><span class="bn">প্রয়োজনের সময় মানুষের পাশে দাঁড়ানো।</span><span class="en">Standing by people in need.</span></p></div>
+</div>
+</section>
+
+<section id="upcoming">
+<h2><span class="bn">আসন্ন প্রকল্প</span><span class="en">Upcoming Project</span></h2>
+<p class="lead"><span class="bn">আমাদের আসন্ন প্রকল্পের তথ্য শীঘ্রই এখানে যোগ হবে।</span><span class="en">Details of our upcoming projects will be added here soon.</span></p>
+</section>
+
+<section id="ourwork">
+<h2><span class="bn">আমাদের কাজ</span><span class="en">Our Work</span></h2>
+<p class="lead"><span class="bn">আমরা এ পর্যন্ত যে কাজগুলো করেছি, তার বিবরণ শীঘ্রই এখানে যোগ হবে।</span><span class="en">The work we have done so far will be shown here soon.</span></p>
+</section>
+
+<section id="about">
+<h2><span class="bn">আমাদের কথা</span><span class="en">About us</span></h2>
+<p class="lead"><span class="bn">অগ্রজ এমন একটি সংগঠন যা এলাকার ছোট সমস্যাগুলো নিজেরাই মিলেমিশে সমাধান করতে চায়। (এখানে আপনার সংগঠনের গল্প লিখুন।)</span><span class="en">Agraj is an organization that wants to solve small local problems together. (Add your organization’s story here.)</span></p>
+</section>
+
+<section id="members">
+<h2><span class="bn">সদস্য</span><span class="en">Members</span></h2>
+<p class="lead"><span class="bn">আমাদের সদস্যদের পরিচিতি শীঘ্রই এখানে যুক্ত হবে।</span><span class="en">Our members will be introduced here soon.</span></p>
+<div class="mlist" id="mlist"></div>
+</section>
+
+<section id="apply">
+<h2><span class="bn">আবেদন</span><span class="en">Apply</span></h2>
+<p class="lead"><span class="bn">আপনি কীভাবে যুক্ত হতে চান, সেটা বেছে নিন।</span><span class="en">Choose how you would like to take part.</span></p>
+<div class="grid">
+<div class="tile t3" id="apply-work"><h3><span class="bn">কাজের জন্য আবেদন</span><span class="en">Apply for Work</span></h3><p><span class="bn">সংগঠনের কাজে যুক্ত হতে চাইলে আবেদন করুন।</span><span class="en">Apply if you want to work with the organization.</span></p><a class="btn" href="#form-work"><span class="bn">আবেদন করুন</span><span class="en">Apply now</span></a></div>
+<div class="tile t1" id="apply-zone"><h3><span class="bn">নতুন জোনের জন্য আবেদন</span><span class="en">Apply for a new zone</span></h3><p><span class="bn">আপনার এলাকায় নতুন জোন খুলতে চাইলে আবেদন করুন।</span><span class="en">Apply if you want to open a new zone in your area.</span></p><a class="btn" href="#form-zone"><span class="bn">আবেদন করুন</span><span class="en">Apply now</span></a></div>
+<div class="tile t4" id="apply-member"><h3><span class="bn">সদস্য হোন</span><span class="en">Become a Member</span></h3><p><span class="bn">সদস্য হয়ে সংগঠনের পরিকল্পনায় অংশ নিন।</span><span class="en">Join as a member and help shape our plans.</span></p><a class="btn" href="#form-member"><span class="bn">সদস্য হওয়ার আবেদন</span><span class="en">Request membership</span></a></div>
+</div>
+</section>
+
+<section id="join">
+<div class="join">
+<h2><span class="bn">একসাথে এগিয়ে চলি</span><span class="en">Let’s move forward together</span></h2>
+<p><span class="bn">স্বেচ্ছাসেবক হিসেবে যুক্ত হোন, অথবা আপনার এলাকার একটি সমস্যার কথা আমাদের জানান।</span><span class="en">Volunteer with us, or tell us about a problem in your area.</span></p>
+<a class="btn" href="mailto:agraj250@gmail.com"><span class="bn">যোগাযোগ করুন</span><span class="en">Get in touch</span></a>
+</div>
+</section>
+<section id="contact">
+<h2><span class="bn">যোগাযোগ করুন</span><span class="en">Contact Us</span></h2>
+<p class="lead"><span class="bn">যেকোনো প্রশ্ন বা পরামর্শের জন্য ইমেইল করুন।</span><span class="en">Email us for any question or suggestion.</span></p>
+<p style="margin:0 0 20px"><strong><span class="bn">ঠিকানা</span><span class="en">Address</span></strong><br><span class="bn">জেলখানা চৌমুহনী বাজার (১ নং ওয়ার্ড), এম. বালিয়াতলী ইউনিয়ন (৯ নং), বরগুনা সদর, বরগুনা - ৮৭০০</span><span class="en">Jelkhana Chowmuhani Bazar (Ward 1), M. Baliatali Union (No. 9), Barguna Sadar, Barguna - 8700</span></p>
+<a class="btn" href="mailto:agraj250@gmail.com" style="background:var(--teal);color:#fff">agraj250@gmail.com</a>
+</section>
+
+<section id="donate">
+<div class="join don-box">
+<h2><span class="bn">♥ আপনার অনুদান বদলে দিতে পারে একটি জীবন</span><span class="en">♥ Your donation can change a life</span></h2>
+<p><span class="bn">ছোট অনুদানও আমাদের কাজকে এগিয়ে নিয়ে যায়।</span><span class="en">Even a small donation moves our work forward.</span></p>
+<div class="note"><span class="bn">অনুদানের মাধ্যম (বিকাশ / নগদ / ব্যাংক) এখানে যোগ হবে</span><span class="en">Donation methods (bKash / Nagad / bank) will be added here</span></div>
+</div>
+</section>
+</main>
+
+<div class="fv" id="formview" hidden>
+<h2><span class="bn">সদস্য হওয়ার আবেদন ফর্ম</span><span class="en">Membership application form</span></h2>
+<p class="lead"><span class="bn">সব তথ্য সঠিকভাবে পূরণ করুন।</span><span class="en">Please fill in every field.</span></p>
+<form id="appform">
+<input id="ty" type="hidden" value="member">
+<div><label for="ph"><span class="bn">ছবি</span><span class="en">Photo</span></label><input id="ph" type="file" accept="image/*" required><img id="prev" alt=""></div>
+<div><label for="nm"><span class="bn">নাম</span><span class="en">Name</span></label><input id="nm" required autocomplete="name"></div>
+<div class="two"><div><label for="fa"><span class="bn">পিতার নাম</span><span class="en">Father’s name</span></label><input id="fa" required></div><div><label for="mo"><span class="bn">মাতার নাম</span><span class="en">Mother’s name</span></label><input id="mo" required></div></div>
+<div><label for="tel"><span class="bn">যোগাযোগ নম্বর</span><span class="en">Contact number</span></label><input id="tel" type="tel" required pattern="(\+?88)?01[3-9][0-9]{8}" placeholder="01XXXXXXXXX"></div>
+<div><label for="nid"><span class="bn">এনআইডি / জন্ম নিবন্ধন নম্বর</span><span class="en">NID / birth certificate number</span></label><input id="nid" inputmode="numeric" required pattern="([0-9]{10}|[0-9]{13}|[0-9]{17})"></div>
+<div><label for="edu"><span class="bn">শিক্ষাগত যোগ্যতা</span><span class="en">Education</span></label><input id="edu" required></div>
+<div class="two"><div><label for="dis"><span class="bn">জেলা</span><span class="en">District</span></label><input id="dis" required></div><div><label for="upa"><span class="bn">উপজেলা</span><span class="en">Upazila</span></label><input id="upa" required></div></div>
+<div class="two"><div><label for="uni"><span class="bn">ইউনিয়ন</span><span class="en">Union</span></label><input id="uni" required></div><div><label for="wd"><span class="bn">ওয়ার্ড</span><span class="en">Ward</span></label><input id="wd" required></div></div>
+<div><label for="zn"><span class="bn">জোন</span><span class="en">Zone</span></label><input id="zn" required></div>
+<div><label for="f1"><span class="bn">সংযুক্তি ১: এনআইডি অথবা জন্ম নিবন্ধন (PDF)</span><span class="en">Attachment 1: NID or birth certificate (PDF)</span></label><input id="f1" type="file" accept=".pdf,application/pdf" required></div>
+<div><label for="f2"><span class="bn">সংযুক্তি ২: শিক্ষাগত সনদ (PDF)</span><span class="en">Attachment 2: educational certificate (PDF)</span></label><input id="f2" type="file" accept=".pdf,application/pdf" required></div>
+<button class="btn" type="submit"><span class="bn">আবেদন জমা দিন</span><span class="en">Submit application</span></button>
+<div class="msg" id="sent" hidden><span class="bn">আপনার ইমেইল অ্যাপ খুলবে। ছবি ও দুটি PDF ফাইল ইমেইলে সংযুক্ত করে পাঠান।</span><span class="en">Your email app will open. Attach your photo and the two PDF files to the email, then send it.</span></div>
+<div class="msg" id="big" hidden><span class="bn">প্রতিটি ফাইল ৫ MB-এর মধ্যে রাখুন।</span><span class="en">Keep each file under 5 MB.</span></div>
+</form>
+</div>
+
+<div class="fv" id="zoneview" hidden>
+<h2><span class="bn">নতুন জোনের জন্য আবেদন</span><span class="en">Apply for a new zone</span></h2>
+<p class="lead"><span class="bn">জোনের ঠিকানা পূরণ করুন।</span><span class="en">Please enter the location of the zone.</span></p>
+<form id="zform">
+<div class="two"><div><label for="zd"><span class="bn">জেলা</span><span class="en">District</span></label><input id="zd" required></div><div><label for="zu"><span class="bn">উপজেলা</span><span class="en">Upazila</span></label><input id="zu" required></div></div>
+<div class="two"><div><label for="zi"><span class="bn">ইউনিয়ন</span><span class="en">Union</span></label><input id="zi" required></div><div><label for="zw"><span class="bn">ওয়ার্ড</span><span class="en">Ward</span></label><input id="zw" required></div></div>
+<div><label for="zz"><span class="bn">জোন</span><span class="en">Zone</span></label><input id="zz" required></div>
+<label class="chk" for="zc"><input id="zc" type="checkbox"><span><span class="bn">আপনার জোনে ১০ জন স্বেচ্ছাসেবক আছেন। <span class="hint">(টিক দিলে জমা দেওয়ার বাটন আসবে)</span></span><span class="en">Your zone has 10 volunteers. <span class="hint">(Tick the box to show the submit button.)</span></span></span></label>
+<button class="btn" id="zs" type="submit" hidden><span class="bn">আবেদন জমা দিন</span><span class="en">Submit application</span></button>
+<div class="msg" id="zsent" hidden><span class="bn">আপনার ইমেইল অ্যাপ খুলবে। সেখান থেকে ইমেইলটি পাঠিয়ে দিন।</span><span class="en">Your email app will open. Send the email from there.</span></div>
+</form>
+</div>
+
+<div class="fv" id="workview" hidden>
+<h2><span class="bn">কাজের জন্য আবেদন</span><span class="en">Apply for work</span></h2>
+<p class="lead"><span class="bn">কাজের তথ্য পূরণ করুন।</span><span class="en">Please fill in the details of the work.</span></p>
+<form id="kform">
+<div><label for="kt"><span class="bn">কাজের ধরন</span><span class="en">Type of work</span></label><input id="kt" required></div>
+<div><label for="kdt"><span class="bn">কাজের তারিখ ও সময়</span><span class="en">Date and time of work</span></label><input id="kdt" type="datetime-local" required></div>
+<div class="two"><div><label for="kd"><span class="bn">জেলা</span><span class="en">District</span></label><input id="kd" required></div><div><label for="ku"><span class="bn">উপজেলা</span><span class="en">Upazila</span></label><input id="ku" required></div></div>
+<div class="two"><div><label for="ki"><span class="bn">ইউনিয়ন</span><span class="en">Union</span></label><input id="ki" required></div><div><label for="kz"><span class="bn">জোন</span><span class="en">Zone</span></label><input id="kz" required></div></div>
+<div><label for="kx"><span class="bn">কাজের বিস্তারিত তথ্য</span><span class="en">Work details</span></label><textarea id="kx" required></textarea></div>
+<button class="btn" type="submit"><span class="bn">আবেদন জমা দিন</span><span class="en">Submit application</span></button>
+<div class="msg" id="ksent" hidden><span class="bn">আপনার ইমেইল অ্যাপ খুলবে। সেখান থেকে ইমেইলটি পাঠিয়ে দিন।</span><span class="en">Your email app will open. Send the email from there.</span></div>
+</form>
+</div>
+
+<footer><span class="bn">© অগ্রজ। সবার জন্য, সবার সাথে।</span><span class="en">© Agraj. For everyone, with everyone.</span></footer>
+
+<script>
+(function(){
+window.onerror=function(m,s,l){var d=document.createElement('div');d.style.cssText='position:fixed;bottom:0;left:0;right:0;background:#b00;color:#fff;padding:6px 10px;font:12px monospace;z-index:99';d.textContent='JS error: '+m+' (line '+l+')';document.body.appendChild(d)};
+var b=document.querySelectorAll('.tog button');
+function set(l){document.body.classList.toggle('l-bn',l==='bn');document.documentElement.lang=l;for(var i=0;i<b.length;i++){b[i].setAttribute('aria-pressed',b[i].getAttribute('data-l')===l?'true':'false')}try{localStorage.setItem('lang',l)}catch(e){}}
+window.setLang=set;
+var mv=document.querySelector('main'),fv=document.getElementById('formview'),zv=document.getElementById('zoneview'),wv=document.getElementById('workview');
+function route(h){var m=h==='form-member',z=h==='form-zone',w=h==='form-work',f=m||z||w;mv.hidden=f;fv.hidden=!m;zv.hidden=!z;wv.hidden=!w;document.body.classList.toggle('formpage',f);if(f||h==='top'){window.scrollTo(0,0)}else if(h){var t=document.getElementById(h);if(t)t.scrollIntoView()}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var d=a.closest('details');if(d)d.open=false;route(a.getAttribute('href').slice(1))});route('');
+function openMail(form,to,sub,body){var u='mailto:'+to+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body),w=null;try{w=window.open(u,'_blank')}catch(x){}
+if(!w){try{window.top.location.href=u}catch(x){}}
+var o=document.getElementById('mfb');if(!o){o=document.createElement('div');o.id='mfb';o.className='msg'}
+o.textContent='';var p=document.createElement('p'),t=document.createElement('textarea');
+p.textContent='ইমেইল অ্যাপ না খুললে নিচের লেখা কপি করে ' + to + ' ঠিকানায় পাঠান / If your email app does not open, copy this text and email it to ' + to;
+t.readOnly=true;t.rows=8;t.value=body;o.appendChild(p);o.appendChild(t);form.appendChild(o)}
+var MEMBERS=[];
+(function(){var L=document.getElementById('mlist'),M=MEMBERS.slice().sort(function(a,b){return a.uid-b.uid});
+if(M.length){document.querySelector('#members .lead').hidden=true}
+function lb(bn,en){var f=document.createDocumentFragment(),a=document.createElement('span'),b=document.createElement('span');a.className='bn';a.textContent=bn;b.className='en';b.textContent=en;f.appendChild(a);f.appendChild(b);return f}
+M.forEach(function(m){var c=document.createElement('div');c.className='mc';var av;
+if(m.photo){av=document.createElement('img');av.src=m.photo;av.alt=''}else{av=document.createElement('div');av.textContent=(m.name||'?').charAt(0)}av.className='av';
+var t=document.createElement('div'),n=document.createElement('b'),u=document.createElement('span'),s=document.createElement('small');
+n.textContent=m.name;u.className='uid';u.textContent='UID '+String(m.uid).padStart(5,'0');
+[['জেলা','District',m.district],['উপজেলা','Upazila',m.upazila],['ইউনিয়ন','Union',m.union],['জোন','Zone',m.zone]].forEach(function(p){var r=document.createElement('span');r.appendChild(lb(p[0]+': ',p[1]+': '));r.appendChild(document.createTextNode(p[2]+'  '));s.appendChild(r)});
+t.appendChild(n);t.appendChild(u);t.appendChild(s);c.appendChild(av);c.appendChild(t);L.appendChild(c)})})();
+var ph=document.getElementById('ph');
+ph.addEventListener('change',function(){var p=document.getElementById('prev'),f=ph.files[0];if(f){p.src=URL.createObjectURL(f);p.style.display='block'}else{p.style.display='none'}});
+document.getElementById('appform').addEventListener('submit',function(e){e.preventDefault();
+var g=function(x){return document.getElementById(x).value},big=false;
+['ph','f1','f2'].forEach(function(x){var f=document.getElementById(x).files[0];if(f&&f.size>5242880)big=true});
+document.getElementById('big').hidden=!big;document.getElementById('sent').hidden=big;if(big)return;
+var b=['Type: '+g('ty'),'Name: '+g('nm'),'Father: '+g('fa'),'Mother: '+g('mo'),'Phone: '+g('tel'),'NID/Birth cert no: '+g('nid'),'Education: '+g('edu'),'District: '+g('dis'),'Upazila: '+g('upa'),'Union: '+g('uni'),'Ward: '+g('wd'),'Zone: '+g('zn'),'','(Attach: photo, NID/birth certificate PDF, educational certificate PDF)'].join('\n');
+openMail(e.target,'agraj250@gmail.com','Application: '+g('nm'),b);
+document.getElementById('sent').hidden=false});
+var zc=document.getElementById('zc');zc.addEventListener('change',function(){document.getElementById('zs').hidden=!zc.checked});
+document.getElementById('zform').addEventListener('submit',function(e){e.preventDefault();if(!zc.checked)return;var g=function(x){return document.getElementById(x).value};
+var b=['District: '+g('zd'),'Upazila: '+g('zu'),'Union: '+g('zi'),'Ward: '+g('zw'),'Zone: '+g('zz'),'Confirmed: the zone has 10 volunteers'].join('\n');
+openMail(e.target,'agraj250@gmail.com','New zone application: '+g('zz'),b);document.getElementById('zsent').hidden=false});
+document.getElementById('kform').addEventListener('submit',function(e){e.preventDefault();var g=function(x){return document.getElementById(x).value};
+var b=['Type of work: '+g('kt'),'Date and time: '+g('kdt'),'District: '+g('kd'),'Upazila: '+g('ku'),'Union: '+g('ki'),'Zone: '+g('kz'),'','Details:',g('kx')].join('\n');
+openMail(e.target,'agraj250@gmail.com','Work application: '+g('kt'),b);document.getElementById('ksent').hidden=false});
+document.addEventListener('click',function(e){var d=document.querySelector('.dd');if(d&&!d.contains(e.target))d.open=false});
+try{var s=localStorage.getItem('lang');if(s==='en'||s==='bn')set(s)}catch(e){}
+})();
+</script>
+</body>
+</html>
